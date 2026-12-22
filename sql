@@ -1,0 +1,1 @@
+alter table devices add column ransom_note text;
