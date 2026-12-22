@@ -1,0 +1,2 @@
+private const val BASE = "https://your-app.up.railway.app/api"
+private const val KEY = "same value as AGENT_KEY"
