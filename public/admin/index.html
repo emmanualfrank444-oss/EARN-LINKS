@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EARN-LINKS Owner</title>
+<link rel="stylesheet" href="/admin/style.css">
+</head>
+<body>
+<div id="login" class="card">
+  <h1>Owner login</h1>
+  <input id="email" placeholder="Owner email" autocomplete="email">
+  <input id="pass" type="password" placeholder="Passkey">
+  <button id="go">Sign in</button>
+  <p id="err" class="err"></p>
+</div>
+
+<div id="app" hidden>
+  <nav>
+    <b>Owner</b>
+    <a href="#" data-tab="devices">Devices</a>
+    <a href="#" data-tab="admins">Admins</a>
+    <a href="#" id="out">Out</a>
+  </nav>
+  <div id="stats"></div>
+  <div id="view"></div>
+</div>
+<script src="/admin/app.js"></script>
+</body>
+</html>
